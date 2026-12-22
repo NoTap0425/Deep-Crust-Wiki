@@ -1,0 +1,42 @@
+{
+  "introduction.mdx": {
+    "name": "The Deep Crust",
+    "icon": "Gem"
+  },
+  "getting_started.mdx": {
+    "name": "Getting started",
+    "icon": "Rocket"
+  },
+  "biomes_and_gases.mdx": {
+    "name": "Biomes and gases",
+    "icon": "Mountain"
+  },
+  "creatures.mdx": {
+    "name": "Creatures",
+    "icon": "Bug"
+  },
+  "places.mdx": {
+    "name": "Places",
+    "icon": "MapPin"
+  },
+  "weapons.mdx": {
+    "name": "Weapons",
+    "icon": "Sword"
+  },
+  "gear.mdx": {
+    "name": "Gear",
+    "icon": "Backpack"
+  },
+  "rails.mdx": {
+    "name": "Rails",
+    "icon": "TrainTrack"
+  },
+  "twinning.mdx": {
+    "name": "Twinning",
+    "icon": "Sparkles"
+  },
+  "workbench.mdx": {
+    "name": "The Workbench",
+    "icon": "Hammer"
+  }
+}
