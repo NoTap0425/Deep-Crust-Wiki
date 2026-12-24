@@ -19,6 +19,10 @@
     "name": "Places",
     "icon": "MapPin"
   },
+  "traders.mdx": {
+    "name": "Traders",
+    "icon": "Coins"
+  },
   "weapons.mdx": {
     "name": "Weapons",
     "icon": "Sword"
@@ -31,8 +35,16 @@
     "name": "Rails",
     "icon": "TrainTrack"
   },
+  "twinning.mdx": {
+    "name": "Twinning",
+    "icon": "Sparkles"
+  },
   "workbench.mdx": {
     "name": "The Workbench",
     "icon": "Hammer"
+  },
+  "whats_new.mdx": {
+    "name": "What's new",
+    "icon": "Megaphone"
   }
 }
