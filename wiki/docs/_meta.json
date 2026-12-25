@@ -43,8 +43,16 @@
     "name": "The Workbench",
     "icon": "Hammer"
   },
+  "enchantments.mdx": {
+    "name": "Enchantments",
+    "icon": "BookOpen"
+  },
   "whats_new.mdx": {
     "name": "What's new",
     "icon": "Megaphone"
+  },
+  "story_so_far.mdx": {
+    "name": "The story so far",
+    "icon": "ScrollText"
   }
 }
